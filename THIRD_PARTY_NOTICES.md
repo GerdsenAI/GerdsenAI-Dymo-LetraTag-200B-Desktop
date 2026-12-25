@@ -1,8 +1,8 @@
 # Third-Party Notices
 
-This product includes third-party software. Those components remain under
-their original licenses. This file preserves the copyright notices and
-permission text required by those licenses.
+This file preserves the copyright notice and MIT license text for the
+vendored `ysfchn/dymo-bluetooth` engine in `engine/`. Other runtime
+dependencies keep their own licenses through their package managers.
 
 ## ysfchn/dymo-bluetooth
 

@@ -151,9 +151,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-[MIT](LICENSE). Bundled third-party licenses (including the
-[`ysfchn/dymo-bluetooth`](https://github.com/ysfchn/dymo-bluetooth) engine) are in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Built with Tauri · Rust · React.
+[MIT](LICENSE). The bundled [`ysfchn/dymo-bluetooth`](https://github.com/ysfchn/dymo-bluetooth)
+engine is also MIT; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Built with Tauri · Rust · React.
 
 ## Acknowledgements
 
