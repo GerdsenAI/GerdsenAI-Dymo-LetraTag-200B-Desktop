@@ -112,14 +112,15 @@ React + TypeScript (Vite)  ──Tauri invoke──►  Rust (Tauri 2)  ──st
 ## Build from source
 
 **Prerequisites:** [Node.js](https://nodejs.org/) 20+, [Rust](https://rustup.rs/) (stable) with the
-[Tauri prerequisites](https://tauri.app/start/prerequisites/), and [Python](https://www.python.org/) 3.9+.
+[Tauri prerequisites](https://tauri.app/start/prerequisites/), and [Python](https://www.python.org/) 3.11+
+(Pillow 13 requires it).
 
 ```bash
 npm install
 
 # one-time: create the engine venv used by the dev sidecar
 python -m venv engine/.venv
-engine/.venv/Scripts/python -m pip install bleak~=1.1.1 pillow~=11.0.0 "python-barcode[images]~=0.15.1" pyinstaller   # Windows
+engine/.venv/Scripts/python -m pip install bleak~=1.1.1 "pillow>=13.0.0,<14" "python-barcode[images]~=0.15.1" pyinstaller   # Windows
 # (macOS/Linux: engine/.venv/bin/python -m pip install …)
 
 npm run tauri dev
