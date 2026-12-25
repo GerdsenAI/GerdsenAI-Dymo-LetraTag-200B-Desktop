@@ -16,7 +16,7 @@ bleak==1.1.1
     # via dymo-bt-desktop
 dbus-fast==2.22.1
     # via bleak
-pillow==11.0.0
+pillow==13.0.0
     # via dymo-bt-desktop
 typing-extensions==4.12.2
     # via bleak

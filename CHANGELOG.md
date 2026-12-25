@@ -6,6 +6,13 @@ on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project fo
 
 ## [Unreleased]
 
+### Security
+- Upgrade Pillow to 13.0.0 (engine now requires Python 3.11+) and patch Vite, PostCSS,
+  and other npm/Cargo lockfile CVEs from the 2026-12-25 public-repo baseline audit.
+- Enable a restrictive Tauri Content-Security-Policy (inline styles remain allowed;
+  scripts are `'self'` only) and pin GitHub Actions to commit SHAs with least-privilege
+  `permissions`.
+
 ### Added
 - **Barcode + text on one label.** A "Big text beside it" field prints text (e.g. a
   bin or shelf code like `A1`) at full head height left of the barcode, so one strip
