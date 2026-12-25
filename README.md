@@ -152,13 +152,14 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-[MIT](LICENSE). The Bluetooth + rasterization engine is
-[`ysfchn/dymo-bluetooth`](https://github.com/ysfchn/dymo-bluetooth) (MIT). Built with Tauri · Rust · React.
+[MIT](LICENSE). The bundled [`ysfchn/dymo-bluetooth`](https://github.com/ysfchn/dymo-bluetooth)
+engine is also MIT; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Built with Tauri · Rust · React.
 
 ## Acknowledgements
 
 - [`ysfchn/dymo-bluetooth`](https://github.com/ysfchn/dymo-bluetooth) — the reverse-engineered LetraTag
-  200B Bluetooth protocol and rasterizer this app is built on.
+  200B Bluetooth protocol and rasterizer this app is built on (MIT; see
+  [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 - [Tauri](https://tauri.app/), [React](https://react.dev/), [bleak](https://github.com/hbldh/bleak),
   [Pillow](https://python-pillow.org/), and [Lucide](https://lucide.dev/).
 
